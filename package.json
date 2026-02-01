@@ -1,18 +1,62 @@
 {
   "name": "digital-wallet-ui",
   "version": "1.0.0",
+  "description": "A cross-platform digital wallet user interface built with Expo.",
+  "author": "Alex Chirea <ac.chirea@gmail.com> (https://lexera.ro)",
+  "license": "CC-BY-NC-SA-4.0",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexchirea/digital-wallet-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alexchirea/digital-wallet-ui/issues"
+  },
+  "homepage": "https://github.com/alexchirea/digital-wallet-ui#readme",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
   },
   "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-navigation/native": "^7.1.28",
+    "@react-navigation/native-stack": "^7.11.0",
+    "axios": "^1.13.4",
     "expo": "~54.0.33",
+    "expo-secure-store": "~15.0.8",
     "expo-status-bar": "~3.0.9",
+    "jwt-decode": "^4.0.0",
+    "lucide-react-native": "^0.563.0",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "^15.15.1",
+    "react-native-web": "^0.21.0"
   },
-  "private": true
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.3",
+    "@eslint/js": "^9.39.2",
+    "@types/react": "~19.1.10",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-native": "^5.0.0",
+    "prettier": "^3.8.1",
+    "typescript": "~5.9.2"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "wallet",
+    "ui",
+    "fintech"
+  ]
 }
